@@ -1,0 +1,19 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;	
+	
+}
+.flex{
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+}
+header{
+	padding:20px 10%;
+}
+nav li {
+	float:left;
+	list-style-type:none;
+	
+}
